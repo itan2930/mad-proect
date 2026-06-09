@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.EthiopiaDestinations" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ethiopia_gold_primary</item>
+        <item name="colorPrimaryVariant">@color/ethiopia_gold_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/day_background</item>
+        <item name="colorSurface">@color/day_surface</item>
+        <item name="colorOnSurface">@color/day_text_primary</item>
+    </style>
+</resources>

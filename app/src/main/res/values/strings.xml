@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Ethiopia Destinations</string>
+    <string name="splash_tagline">Discover the Land of Origins</string>
+    <string name="home_toolbar_title">Ethiopia Destinations </string>
+    <string name="booking_count_label">Active Bookings Reserved: %1$d</string>
+    <string name="error_no_internet_maps">An internet connection is required to resolve Google Maps coordinates.</string>
+    <string name="error_no_maps_app">No compatible mapping client installed on this mobile device.</string>
+</resources>
